@@ -7,6 +7,7 @@
  "spots": [
   {
    "trip": "Santa Bárbara Eco-Beach Resort",
+   "country": "Portugal (Azores)",
    "airport": "PDL",
    "lat": 37.78,
    "lon": -25.5,
@@ -23,10 +24,24 @@
     330
    ],
    "cluster": "São Miguel pair",
+   "water_f": [
+    71,
+    74
+   ],
+   "air_f": [
+    60,
+    70
+   ],
+   "nightly_usd": [
+    200,
+    350
+   ],
+   "wetsuit": "springsuit or 2mm",
    "notes": "Villa resort + on-site school; 3–6mo"
   },
   {
    "trip": "Rincón",
+   "country": "Puerto Rico (USA)",
    "airport": "SJU",
    "lat": 18.34,
    "lon": -67.25,
@@ -46,10 +61,24 @@
     360
    ],
    "cluster": "",
+   "water_f": [
+    78,
+    81
+   ],
+   "air_f": [
+    78,
+    88
+   ],
+   "nightly_usd": [
+    120,
+    250
+   ],
+   "wetsuit": "trunks",
    "notes": "Easy; winter 3–6mo"
   },
   {
    "trip": "Soup Bowl (Barbados) — autumn strike",
+   "country": "Barbados",
    "airport": "BGI",
    "lat": 13.21,
    "lon": -59.53,
@@ -67,10 +96,24 @@
     120
    ],
    "cluster": "Barbados pair",
+   "water_f": [
+    83,
+    85
+   ],
+   "air_f": [
+    78,
+    88
+   ],
+   "nightly_usd": [
+    120,
+    250
+   ],
+   "wetsuit": "trunks",
    "notes": "Walk-in; watch the hurricane models"
   },
   {
    "trip": "Madeira (Jardim do Mar)",
+   "country": "Portugal (Madeira)",
    "airport": "FNC",
    "lat": 32.67,
    "lon": -17.1,
@@ -91,10 +134,24 @@
     360
    ],
    "cluster": "",
+   "water_f": [
+    66,
+    71
+   ],
+   "air_f": [
+    62,
+    72
+   ],
+   "nightly_usd": [
+    120,
+    250
+   ],
+   "wetsuit": "3/2 or springsuit",
    "notes": "Easy; village lodging"
   },
   {
    "trip": "Chicama + Pacasmayo",
+   "country": "Peru",
    "airport": "LIM",
    "lat": -7.84,
    "lon": -79.45,
@@ -115,10 +172,24 @@
     270
    ],
    "cluster": "",
+   "water_f": [
+    60,
+    66
+   ],
+   "air_f": [
+    65,
+    75
+   ],
+   "nightly_usd": [
+    50,
+    120
+   ],
+   "wetsuit": "3/2 (4/3 Jul–Aug)",
    "notes": "Easy; hotel packages"
   },
   {
    "trip": "Nova Scotia (Lawrencetown)",
+   "country": "Canada",
    "airport": "YHZ",
    "lat": 44.62,
    "lon": -63.32,
@@ -136,10 +207,24 @@
     220
    ],
    "cluster": "",
+   "water_f": [
+    58,
+    65
+   ],
+   "air_f": [
+    58,
+    68
+   ],
+   "nightly_usd": [
+    50,
+    120
+   ],
+   "wetsuit": "3/2 Aug → 4/3 by Oct",
    "notes": "Easy"
   },
   {
    "trip": "Outer Banks (Cape Hatteras)",
+   "country": "USA (N. Carolina)",
    "airport": "ORF",
    "lat": 35.22,
    "lon": -75.53,
@@ -157,10 +242,24 @@
     200
    ],
    "cluster": "",
+   "water_f": [
+    68,
+    78
+   ],
+   "air_f": [
+    68,
+    78
+   ],
+   "nightly_usd": [
+    120,
+    250
+   ],
+   "wetsuit": "trunks Aug → 3/2 by late Oct",
    "notes": "House rentals easy"
   },
   {
    "trip": "Zicatela (Puerto Escondido proper)",
+   "country": "Mexico",
    "airport": "PXM",
    "lat": 15.86,
    "lon": -97.07,
@@ -181,10 +280,24 @@
     240
    ],
    "cluster": "Puerto Escondido pair",
+   "water_f": [
+    82,
+    86
+   ],
+   "air_f": [
+    80,
+    92
+   ],
+   "nightly_usd": [
+    50,
+    120
+   ],
+   "wetsuit": "trunks",
    "notes": "Easy; hotels on the strip"
   },
   {
    "trip": "Noah Surf House (Santa Cruz)",
+   "country": "Portugal",
    "airport": "LIS",
    "lat": 39.14,
    "lon": -9.38,
@@ -201,10 +314,24 @@
     350
    ],
    "cluster": "Silver Coast pair",
+   "water_f": [
+    63,
+    67
+   ],
+   "air_f": [
+    60,
+    70
+   ],
+   "nightly_usd": [
+    250,
+    450
+   ],
+   "wetsuit": "3/2",
    "notes": "8 rooms + 13 bungalows; 7-night packages"
   },
   {
    "trip": "El Zonte + El Tunco (La Libertad)",
+   "country": "El Salvador",
    "airport": "SAL",
    "lat": 13.49,
    "lon": -89.42,
@@ -227,10 +354,24 @@
     250
    ],
    "cluster": "La Libertad corridor",
+   "water_f": [
+    82,
+    86
+   ],
+   "air_f": [
+    82,
+    92
+   ],
+   "nightly_usd": [
+    50,
+    120
+   ],
+   "wetsuit": "trunks",
    "notes": "Easy; near walk-in"
   },
   {
    "trip": "Bundoran + Sligo",
+   "country": "Ireland",
    "airport": "DUB",
    "lat": 54.47,
    "lon": -8.28,
@@ -247,10 +388,24 @@
     340
    ],
    "cluster": "",
+   "water_f": [
+    55,
+    58
+   ],
+   "air_f": [
+    55,
+    65
+   ],
+   "nightly_usd": [
+    120,
+    250
+   ],
+   "wetsuit": "4/3 + booties (hood by Oct)",
    "notes": "Easy"
   },
   {
    "trip": "Hossegor + Capbreton",
+   "country": "France",
    "airport": "BIQ",
    "lat": 43.66,
    "lon": -1.44,
@@ -267,10 +422,24 @@
     330
    ],
    "cluster": "",
+   "water_f": [
+    64,
+    68
+   ],
+   "air_f": [
+    62,
+    72
+   ],
+   "nightly_usd": [
+    120,
+    250
+   ],
+   "wetsuit": "3/2",
    "notes": "Sept lodging books early"
   },
   {
    "trip": "Fuerteventura",
+   "country": "Spain (Canary Is.)",
    "airport": "FUE",
    "lat": 28.39,
    "lon": -14.0,
@@ -290,10 +459,24 @@
     360
    ],
    "cluster": "",
+   "water_f": [
+    66,
+    70
+   ],
+   "air_f": [
+    65,
+    75
+   ],
+   "nightly_usd": [
+    120,
+    250
+   ],
+   "wetsuit": "3/2 (spring by Mar)",
    "notes": "Easy; many camps"
   },
   {
    "trip": "Famara (Lanzarote)",
+   "country": "Spain (Canary Is.)",
    "airport": "ACE",
    "lat": 29.1,
    "lon": -13.56,
@@ -314,10 +497,24 @@
     360
    ],
    "cluster": "",
+   "water_f": [
+    66,
+    70
+   ],
+   "air_f": [
+    65,
+    75
+   ],
+   "nightly_usd": [
+    50,
+    120
+   ],
+   "wetsuit": "3/2 (spring by Mar)",
    "notes": "Easy; school capital"
   },
   {
    "trip": "Taghazout + Tamraght",
+   "country": "Morocco",
    "airport": "AGA",
    "lat": 30.54,
    "lon": -9.71,
@@ -338,10 +535,24 @@
     360
    ],
    "cluster": "Agadir coast pair",
+   "water_f": [
+    62,
+    68
+   ],
+   "air_f": [
+    60,
+    72
+   ],
+   "nightly_usd": [
+    50,
+    120
+   ],
+   "wetsuit": "3/2 (4/3 midwinter for some)",
    "notes": "Camps 1–3mo"
   },
   {
    "trip": "Scorpion Bay (San Juanico)",
+   "country": "Mexico",
    "airport": "LTO",
    "lat": 26.23,
    "lon": -111.41,
@@ -360,10 +571,24 @@
     260
    ],
    "cluster": "",
+   "water_f": [
+    70,
+    78
+   ],
+   "air_f": [
+    80,
+    92
+   ],
+   "nightly_usd": [
+    50,
+    120
+   ],
+   "wetsuit": "trunks or springsuit",
    "notes": "Scorpion Bay Hotel operating (online booking, restaurant, rentals); trip remains a swell-chase expedition"
   },
   {
    "trip": "Sagres / Algarve",
+   "country": "Portugal",
    "airport": "LIS",
    "lat": 37.0,
    "lon": -8.94,
@@ -381,10 +606,24 @@
     330
    ],
    "cluster": "",
+   "water_f": [
+    64,
+    68
+   ],
+   "air_f": [
+    60,
+    70
+   ],
+   "nightly_usd": [
+    120,
+    250
+   ],
+   "wetsuit": "3/2",
    "notes": "Easy"
   },
   {
    "trip": "Galicia (Pantín / Razo)",
+   "country": "Spain",
    "airport": "LCG",
    "lat": 43.56,
    "lon": -8.23,
@@ -401,10 +640,24 @@
     350
    ],
    "cluster": "",
+   "water_f": [
+    61,
+    65
+   ],
+   "air_f": [
+    60,
+    70
+   ],
+   "nightly_usd": [
+    50,
+    120
+   ],
+   "wetsuit": "4/3 (or warm 3/2)",
    "notes": "Self-assemble; easy"
   },
   {
    "trip": "San Onofre + Doheny (San Clemente)",
+   "country": "USA (California)",
    "airport": "SNA",
    "lat": 33.38,
    "lon": -117.59,
@@ -423,10 +676,24 @@
     270
    ],
    "cluster": "",
+   "water_f": [
+    64,
+    70
+   ],
+   "air_f": [
+    68,
+    80
+   ],
+   "nightly_usd": [
+    120,
+    250
+   ],
+   "wetsuit": "springsuit (trunks Aug–Sep)",
    "notes": "Easy; state-park passes; camps and rentals"
   },
   {
    "trip": "North Shore (Oahu) — winter base",
+   "country": "USA (Hawaii)",
    "airport": "HNL",
    "lat": 21.59,
    "lon": -158.1,
@@ -446,10 +713,24 @@
     360
    ],
    "cluster": "Oahu group",
+   "water_f": [
+    75,
+    77
+   ],
+   "air_f": [
+    75,
+    85
+   ],
+   "nightly_usd": [
+    250,
+    450
+   ],
+   "wetsuit": "trunks",
    "notes": "Vacation rentals; winter books early"
   },
   {
    "trip": "La Saladita + Troncones",
+   "country": "Mexico",
    "airport": "ZIH",
    "lat": 17.72,
    "lon": -101.75,
@@ -470,10 +751,24 @@
     260
    ],
    "cluster": "",
+   "water_f": [
+    82,
+    86
+   ],
+   "air_f": [
+    80,
+    92
+   ],
+   "nightly_usd": [
+    50,
+    120
+   ],
+   "wetsuit": "trunks",
    "notes": "Beach houses 3–6mo"
   },
   {
    "trip": "Pavones",
+   "country": "Costa Rica",
    "airport": "SJO",
    "lat": 8.38,
    "lon": -83.15,
@@ -491,6 +786,19 @@
     240
    ],
    "cluster": "",
+   "water_f": [
+    82,
+    86
+   ],
+   "air_f": [
+    82,
+    92
+   ],
+   "nightly_usd": [
+    120,
+    250
+   ],
+   "wetsuit": "trunks",
    "notes": "DIY; limited lodging"
   }
  ]

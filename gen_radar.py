@@ -172,6 +172,7 @@ def main():
             continue
         spots.append({
             "trip": t["name"],
+            "country": t.get("country", ""),
             "airport": t["airport"],
             "lat": meta["lat"],
             "lon": meta["lon"],
@@ -182,6 +183,10 @@ def main():
             "period_threshold_s": meta["period_s"],
             "preferred_direction": meta["dir"],
             "cluster": t.get("cluster", ""),
+            "water_f": t.get("water_f"),
+            "air_f": t.get("air_f"),
+            "nightly_usd": t.get("nightly_usd"),
+            "wetsuit": t.get("wetsuit", ""),
             "notes": t["booking"],
         })
 
