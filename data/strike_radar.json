@@ -1,5 +1,5 @@
 {
- "_doc": "Strike-radar portfolio for SurfBot. Regenerate with gen_radar.py; do not hand-edit. Spot-id resolution and per-spot threshold overrides live on the SurfBot side.",
+ "_doc": "Strike-radar portfolio for SurfBot. Regenerate with gen_radar.py; do not hand-edit. Uses Open-Meteo marine API (lat/lon based). Per-spot threshold overrides live on the SurfBot side.",
  "gate": {
   "advanced": 7,
   "strikeability": 7
@@ -7,21 +7,29 @@
  "spots": [
   {
    "trip": "Santa Bárbara Eco-Beach Resort",
-   "query": "Santa Bárbara Eco-Beach Resort",
+   "airport": "PDL",
+   "lat": 37.78,
+   "lon": -25.5,
    "months": [
     9,
     10
    ],
    "strike_composite": 79.7,
    "min_lead_days": 2,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 5,
+   "period_threshold_s": 9,
+   "preferred_direction": [
+    200,
+    330
+   ],
    "cluster": "São Miguel pair",
    "notes": "Villa resort + on-site school; 3–6mo"
   },
   {
    "trip": "Rincón",
-   "query": "Rincón",
+   "airport": "SJU",
+   "lat": 18.34,
+   "lon": -67.25,
    "months": [
     11,
     12,
@@ -31,14 +39,20 @@
    ],
    "strike_composite": 78.9,
    "min_lead_days": 2,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 4,
+   "period_threshold_s": 8,
+   "preferred_direction": [
+    300,
+    360
+   ],
    "cluster": "",
    "notes": "Easy; winter 3–6mo"
   },
   {
    "trip": "Soup Bowl (Barbados) — autumn strike",
-   "query": "Soup Bowl",
+   "airport": "BGI",
+   "lat": 13.21,
+   "lon": -59.53,
    "months": [
     8,
     9,
@@ -46,14 +60,20 @@
    ],
    "strike_composite": 78.0,
    "min_lead_days": 2,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 4,
+   "period_threshold_s": 7,
+   "preferred_direction": [
+    0,
+    120
+   ],
    "cluster": "Barbados pair",
    "notes": "Walk-in; watch the hurricane models"
   },
   {
    "trip": "Madeira (Jardim do Mar)",
-   "query": "Madeira",
+   "airport": "FNC",
+   "lat": 32.67,
+   "lon": -17.1,
    "months": [
     10,
     11,
@@ -64,14 +84,20 @@
    ],
    "strike_composite": 76.8,
    "min_lead_days": 3,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 5,
+   "period_threshold_s": 10,
+   "preferred_direction": [
+    280,
+    360
+   ],
    "cluster": "",
    "notes": "Easy; village lodging"
   },
   {
    "trip": "Chicama + Pacasmayo",
-   "query": "Chicama + Pacasmayo",
+   "airport": "LIM",
+   "lat": -7.84,
+   "lon": -79.45,
    "months": [
     4,
     5,
@@ -82,14 +108,20 @@
    ],
    "strike_composite": 76.8,
    "min_lead_days": 4,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 4,
+   "period_threshold_s": 10,
+   "preferred_direction": [
+    180,
+    270
+   ],
    "cluster": "",
    "notes": "Easy; hotel packages"
   },
   {
    "trip": "Nova Scotia (Lawrencetown)",
-   "query": "Nova Scotia",
+   "airport": "YHZ",
+   "lat": 44.62,
+   "lon": -63.32,
    "months": [
     8,
     9,
@@ -97,14 +129,20 @@
    ],
    "strike_composite": 76.0,
    "min_lead_days": 2,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 4,
+   "period_threshold_s": 8,
+   "preferred_direction": [
+    120,
+    220
+   ],
    "cluster": "",
    "notes": "Easy"
   },
   {
    "trip": "Outer Banks (Cape Hatteras)",
-   "query": "Outer Banks",
+   "airport": "ORF",
+   "lat": 35.22,
+   "lon": -75.53,
    "months": [
     8,
     9,
@@ -112,14 +150,20 @@
    ],
    "strike_composite": 75.8,
    "min_lead_days": 2,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 4,
+   "period_threshold_s": 8,
+   "preferred_direction": [
+    90,
+    200
+   ],
    "cluster": "",
    "notes": "House rentals easy"
   },
   {
    "trip": "Zicatela (Puerto Escondido proper)",
-   "query": "Zicatela",
+   "airport": "PXM",
+   "lat": 15.86,
+   "lon": -97.07,
    "months": [
     4,
     5,
@@ -130,28 +174,40 @@
    ],
    "strike_composite": 75.7,
    "min_lead_days": 3,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 6,
+   "period_threshold_s": 12,
+   "preferred_direction": [
+    180,
+    240
+   ],
    "cluster": "Puerto Escondido pair",
    "notes": "Easy; hotels on the strip"
   },
   {
    "trip": "Noah Surf House (Santa Cruz)",
-   "query": "Noah Surf House",
+   "airport": "LIS",
+   "lat": 39.14,
+   "lon": -9.38,
    "months": [
     9,
     10
    ],
    "strike_composite": 75.6,
    "min_lead_days": 2,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 4,
+   "period_threshold_s": 9,
+   "preferred_direction": [
+    270,
+    350
+   ],
    "cluster": "Silver Coast pair",
    "notes": "8 rooms + 13 bungalows; 7-night packages"
   },
   {
    "trip": "El Zonte + El Tunco (La Libertad)",
-   "query": "El Zonte + El Tunco",
+   "airport": "SAL",
+   "lat": 13.49,
+   "lon": -89.42,
    "months": [
     3,
     4,
@@ -164,42 +220,60 @@
    ],
    "strike_composite": 75.4,
    "min_lead_days": 3,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 4,
+   "period_threshold_s": 10,
+   "preferred_direction": [
+    180,
+    250
+   ],
    "cluster": "La Libertad corridor",
    "notes": "Easy; near walk-in"
   },
   {
    "trip": "Bundoran + Sligo",
-   "query": "Bundoran + Sligo",
+   "airport": "DUB",
+   "lat": 54.47,
+   "lon": -8.28,
    "months": [
     9,
     10
    ],
    "strike_composite": 75.0,
    "min_lead_days": 3,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 5,
+   "period_threshold_s": 9,
+   "preferred_direction": [
+    260,
+    340
+   ],
    "cluster": "",
    "notes": "Easy"
   },
   {
    "trip": "Hossegor + Capbreton",
-   "query": "Hossegor + Capbreton",
+   "airport": "BIQ",
+   "lat": 43.66,
+   "lon": -1.44,
    "months": [
     9,
     10
    ],
    "strike_composite": 74.3,
    "min_lead_days": 3,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 4,
+   "period_threshold_s": 9,
+   "preferred_direction": [
+    270,
+    330
+   ],
    "cluster": "",
    "notes": "Sept lodging books early"
   },
   {
    "trip": "Fuerteventura",
-   "query": "Fuerteventura",
+   "airport": "FUE",
+   "lat": 28.39,
+   "lon": -14.0,
    "months": [
     11,
     12,
@@ -209,14 +283,20 @@
    ],
    "strike_composite": 72.6,
    "min_lead_days": 3,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 4,
+   "period_threshold_s": 9,
+   "preferred_direction": [
+    310,
+    360
+   ],
    "cluster": "",
    "notes": "Easy; many camps"
   },
   {
    "trip": "Famara (Lanzarote)",
-   "query": "Famara",
+   "airport": "ACE",
+   "lat": 29.1,
+   "lon": -13.56,
    "months": [
     10,
     11,
@@ -227,14 +307,20 @@
    ],
    "strike_composite": 72.2,
    "min_lead_days": 3,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 4,
+   "period_threshold_s": 9,
+   "preferred_direction": [
+    310,
+    360
+   ],
    "cluster": "",
    "notes": "Easy; school capital"
   },
   {
    "trip": "Taghazout + Tamraght",
-   "query": "Taghazout + Tamraght",
+   "airport": "AGA",
+   "lat": 30.54,
+   "lon": -9.71,
    "months": [
     10,
     11,
@@ -245,14 +331,20 @@
    ],
    "strike_composite": 71.9,
    "min_lead_days": 3,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 4,
+   "period_threshold_s": 9,
+   "preferred_direction": [
+    290,
+    360
+   ],
    "cluster": "Agadir coast pair",
    "notes": "Camps 1–3mo"
   },
   {
    "trip": "Scorpion Bay (San Juanico)",
-   "query": "Scorpion Bay",
+   "airport": "LTO",
+   "lat": 26.23,
+   "lon": -111.41,
    "months": [
     6,
     7,
@@ -261,14 +353,20 @@
    ],
    "strike_composite": 71.5,
    "min_lead_days": 4,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 4,
+   "period_threshold_s": 10,
+   "preferred_direction": [
+    180,
+    260
+   ],
    "cluster": "",
    "notes": "Scorpion Bay Hotel operating (online booking, restaurant, rentals); trip remains a swell-chase expedition"
   },
   {
    "trip": "Sagres / Algarve",
-   "query": "Sagres / Algarve",
+   "airport": "LIS",
+   "lat": 37.0,
+   "lon": -8.94,
    "months": [
     9,
     10,
@@ -276,28 +374,40 @@
    ],
    "strike_composite": 71.4,
    "min_lead_days": 3,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 4,
+   "period_threshold_s": 9,
+   "preferred_direction": [
+    250,
+    330
+   ],
    "cluster": "",
    "notes": "Easy"
   },
   {
    "trip": "Galicia (Pantín / Razo)",
-   "query": "Galicia",
+   "airport": "LCG",
+   "lat": 43.56,
+   "lon": -8.23,
    "months": [
     9,
     10
    ],
    "strike_composite": 71.2,
    "min_lead_days": 3,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 5,
+   "period_threshold_s": 9,
+   "preferred_direction": [
+    280,
+    350
+   ],
    "cluster": "",
    "notes": "Self-assemble; easy"
   },
   {
    "trip": "San Onofre + Doheny (San Clemente)",
-   "query": "San Onofre + Doheny",
+   "airport": "SNA",
+   "lat": 33.38,
+   "lon": -117.59,
    "months": [
     6,
     7,
@@ -306,14 +416,20 @@
    ],
    "strike_composite": 71.0,
    "min_lead_days": 3,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 3,
+   "period_threshold_s": 8,
+   "preferred_direction": [
+    180,
+    270
+   ],
    "cluster": "",
    "notes": "Easy; state-park passes; camps and rentals"
   },
   {
    "trip": "North Shore (Oahu) — winter base",
-   "query": "North Shore",
+   "airport": "HNL",
+   "lat": 21.59,
+   "lon": -158.1,
    "months": [
     11,
     12,
@@ -323,14 +439,20 @@
    ],
    "strike_composite": 69.2,
    "min_lead_days": 4,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 6,
+   "period_threshold_s": 12,
+   "preferred_direction": [
+    300,
+    360
+   ],
    "cluster": "Oahu group",
    "notes": "Vacation rentals; winter books early"
   },
   {
    "trip": "La Saladita + Troncones",
-   "query": "La Saladita + Troncones",
+   "airport": "ZIH",
+   "lat": 17.72,
+   "lon": -101.75,
    "months": [
     4,
     5,
@@ -341,14 +463,20 @@
    ],
    "strike_composite": 68.9,
    "min_lead_days": 3,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 4,
+   "period_threshold_s": 10,
+   "preferred_direction": [
+    180,
+    260
+   ],
    "cluster": "",
    "notes": "Beach houses 3–6mo"
   },
   {
    "trip": "Pavones",
-   "query": "Pavones",
+   "airport": "SJO",
+   "lat": 8.38,
+   "lon": -83.15,
    "months": [
     6,
     7,
@@ -356,8 +484,12 @@
    ],
    "strike_composite": 68.9,
    "min_lead_days": 4,
-   "min_rating": "GOOD",
-   "min_height_ft": 4,
+   "swell_threshold_ft": 4,
+   "period_threshold_s": 12,
+   "preferred_direction": [
+    180,
+    240
+   ],
    "cluster": "",
    "notes": "DIY; limited lodging"
   }

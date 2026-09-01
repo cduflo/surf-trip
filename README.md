@@ -9,8 +9,8 @@ untiered calibration rows when off, fully ranked when on; family division requir
 - `data/trips.json` — the dataset (9 scores per trip + notes + `airport` IATA code for fare search)
 - `score.py` — composite scores, tiers, ±25% weight-sensitivity bands, month calendar → `RANKINGS.md`, `rankings.csv`
 - `gen_report.py` — builds `report.html` (the published artifact) from the dataset
-- `gen_radar.py` — exports `data/strike_radar.json`, the strike-eligible portfolio for SurfBot's radar
-- `monthly_picks.py` — monthly Telegram digest: strike missions (next 2 weeks, solo fare) + planning picks (3mo out, fam/3 fare) via SerpApi
+- `gen_radar.py` — exports `data/strike_radar.json` (lat/lon, airport, swell thresholds) for SurfBot's strike radar
+- `monthly_picks.py` — monthly Telegram digest: best trips 3 months out (fam/3 fares) via SerpApi; strike alerts live in SurfBot
 - `docs/MAINTENANCE.md` — refresh cadence (semi-annual coverage audits, decay passes) + candidate intake
 
 Regenerate everything after editing scores or weights:

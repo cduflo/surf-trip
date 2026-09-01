@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Monthly surf trip picks with fares via SerpApi Google Flights.
+"""Monthly surf trip planning digest via SerpApi Google Flights.
 
-Two sections:
-  1. STRIKE WINDOW — strike-eligible trips bookable in the next 2 weeks (solo fare)
-  2. PLANNING — best trips 3 months out across all divisions, deduplicated,
-     tagged by tier (family of 3 fare). Trips with no resolved fare are skipped.
+Best trips 3 months out across all divisions, deduplicated, tagged by tier
+(family of 3 fare). Trips with no resolved fare are skipped.
+
+Strike alerts are handled by SurfBot's strike radar (see ~/surfbot).
 
 Usage:
     python3 monthly_picks.py                     # send to Telegram
@@ -23,10 +23,8 @@ ROOT = Path(__file__).parent
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
           "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 ORIGINS = ["BOS", "JFK", "EWR"]
-STRIKE_DAYS = 5
 PLAN_DAYS = 7
-MAX_FARE_STRIKE = 2000
-MAX_FARE_PLAN = 5000
+MAX_FARE = 5000
 
 
 def load_env():
@@ -157,38 +155,14 @@ def format_nightly(rng):
     return f"~${rng[0]}–{rng[1]}/nt"
 
 
-def format_message(today, strike_picks, plan_picks):
+def format_message(today, plan_picks):
+    window_label = ", ".join(MONTHS[(today.month + 2 + i) % 12] for i in range(3))
     lines = [
-        f"*{MONTHS[today.month - 1]} {today.year} — Surf Trip Picks*",
+        f"*{MONTHS[today.month - 1]} {today.year} — Trip Planning*",
         "",
+        f"\U0001F4C5 *BEST TRIPS* ({window_label} window)",
     ]
 
-    # Strike section
-    lines.append("⚡ *STRIKE WINDOW* (next 2 weeks)")
-    if strike_picks:
-        for i, p in enumerate(strike_picks, 1):
-            t = p["trip"]
-            tags = "".join(TIER_EMOJI[k] for k in p["tiers"])
-            air = format_temp(*t.get("air_f", [0, 0]))
-            water = format_temp(*t.get("water_f", [0, 0]))
-            nightly = format_nightly(t["nightly_usd"]) if "nightly_usd" in t else ""
-            line = f"  {i}\\. *{t['name']}* {tags}"
-            line += f"\n     {t['country']} | {nightly}"
-            line += f"\n     🌡 Air {air} / Water {water}"
-            if p.get("fare"):
-                price, airlines, origin, dur = p["fare"]
-                dur_str = f" | {format_duration(dur)}" if dur else ""
-                line += f"\n     ✈ ${price:,} RT solo from {origin} ({airlines}){dur_str}"
-            if p.get("url"):
-                line += f"\n     [Flights]({p['url']})"
-            lines.append(line)
-    else:
-        lines.append("  No strike trips in window this month")
-    lines.append("")
-
-    # Planning section
-    window_label = ", ".join(MONTHS[(today.month + 2 + i) % 12] for i in range(3))
-    lines.append(f"\U0001F4C5 *BEST TRIPS* ({window_label} window)")
     if plan_picks:
         for i, p in enumerate(plan_picks, 1):
             t = p["trip"]
@@ -198,7 +172,7 @@ def format_message(today, strike_picks, plan_picks):
             nightly = format_nightly(t["nightly_usd"]) if "nightly_usd" in t else ""
             line = f"  {i}\\. *{t['name']}* {tags}"
             line += f"\n     {t['country']} | {t['window']} | {nightly}"
-            line += f"\n     🌡 Air {air} / Water {water}"
+            line += f"\n     \U0001F321 Air {air} / Water {water}"
             if p.get("fare"):
                 price, airlines, origin, dur = p["fare"]
                 dur_str = f" | {format_duration(dur)}" if dur else ""
@@ -209,7 +183,7 @@ def format_message(today, strike_picks, plan_picks):
     else:
         lines.append("  No trips resolved fares for this window")
     lines.append("")
-    lines.append(f"_Fares are estimates — click to see live prices_")
+    lines.append("_Fares are estimates — click to see live prices_")
     return "\n".join(lines)
 
 
@@ -248,45 +222,6 @@ def main():
     data = json.loads((ROOT / "data" / "trips.json").read_text())
     trips, modes = data["trips"], data["modes"]
 
-    # ---- Strike section: next 2 weeks, solo ----
-    strike_mode = modes["strike"]
-    strike_weights = strike_mode["weights"]
-    strike_depart = today + timedelta(days=7)
-    strike_return = strike_depart + timedelta(days=STRIKE_DAYS)
-    this_month = today.month
-    next_month = this_month % 12 + 1
-
-    strike_eligible = [t for t in trips
-                       if (this_month in t["months"] or next_month in t["months"])
-                       and gate_check(strike_mode, t)
-                       and not t.get("pool")]
-    strike_eligible.sort(key=lambda t: -composite(t["scores"], strike_weights))
-
-    strike_picks = []
-    strike_seen_dests = set()
-    for t in strike_eligible:
-        if len(strike_picks) >= 3:
-            break
-        dest = t["airport"]
-        if dest in strike_seen_dests:
-            continue
-        fare = lookup_fare(dest, strike_depart.isoformat(), strike_return.isoformat(),
-                           adults=1, children=0, sort="cheapest")
-        if fare is None or fare[0] > MAX_FARE_STRIKE:
-            continue
-        strike_seen_dests.add(dest)
-        tiers = []
-        for k, m in modes.items():
-            if gate_check(m, t):
-                tiers.append(k)
-        origin = fare[2]
-        url = google_flights_url(origin, dest, strike_depart.isoformat(), strike_return.isoformat())
-        strike_picks.append({
-            "trip": t,
-            "score": round(composite(t["scores"], strike_weights), 1),
-            "fare": fare, "url": url, "tiers": tiers,
-        })
-
     # ---- Planning section: 3 months out, family of 3, deduplicated ----
     plan_months = upcoming_months(today + timedelta(days=90), lookahead=3)
     plan_depart = today + timedelta(days=90)
@@ -322,7 +257,7 @@ def main():
             continue
         fare = lookup_fare(dest, plan_depart.isoformat(), plan_return.isoformat(),
                            adults=2, children=1, sort="best")
-        if fare is None or fare[0] > MAX_FARE_PLAN:
+        if fare is None or fare[0] > MAX_FARE:
             continue
         plan_seen_airports.add(dest)
         origin = fare[2]
@@ -334,7 +269,7 @@ def main():
             "tiers": list(dict.fromkeys(c["tiers"])),
         })
 
-    msg = format_message(today, strike_picks, plan_picks)
+    msg = format_message(today, plan_picks)
 
     if dry_run:
         print(msg)
