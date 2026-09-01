@@ -55,6 +55,12 @@ roster changed.
 - 2026-08-17: Hotel Fermata (Santa Teresa, Costa Rica) — 35-room beachfront hotel on La Lora break, opened Dec 2025, lower-confidence source, verify before scoring [hospitality trade coverage — verify directly]
 - 2026-08-17: Lamangata Luxury Surf Resort (Dominical, Costa Rica) — all-inclusive boutique resort on an already-scored coastline [https://www.surfer.com/culture/lamangata-luxury-surf-resort-costa-rica]
 
+- 2026-09-01: Koa Bay (Fort Pierce, Florida, USA) — gated residential/hospitality community anchored by Wavegarden Cove + UNIT Surf Pool, ~1,000 units + two hotels, opening end 2026; strongest domestic strike-division fit found this cycle [https://www.surfer.com/news/florida-worlds-biggest-wave-pool-breaks-ground]
+- 2026-09-01: Tropicsurf Superyacht Expedition (Fiji) — new fully-private 131ft charter yacht with no fixed base, itinerary re-shaped daily off live swell data across the Mamanuca/Yasawa chains, launched Mar 2026; boys-trip strike fit on an already-covered coastline [https://tropicsurf.com/blogs/news/fiji-without-limits-introducing-the-tropicsurf-superyacht-expedition]
+- 2026-09-01: Lost Shore Surf Resort (Ratho, Edinburgh, Scotland) — Europe's largest wave pool (Wavegarden Cove), beachfront + on-site lodging + surf academy, opened Nov 2024; UK coastline beyond Bristol currently uncovered [https://www.surfer.com/news/lost-shore-scotland-europes-best-wave-pool]
+- 2026-09-01: PHX Surf (Maricopa, Arizona, USA) — 40-acre Endless Surf (ES48) pool resort with 3D-printed hotel bungalows, groundbreaking Mar 2026; score once proven operating [https://www.surfer.com/news/phx-surf-wave-pool-maricopa-arizona]
+- 2026-09-01: Six Senses Xala (Costalegre, Jalisco, Mexico) — ultra-luxury resort anchored by an engineered private wave reef, pushed to 2027–2028; property-on-known-coast watch [https://www.luxurytraveladvisor.com/hotels/construction-begins-six-senses-xala-mexico]
+
 ## Automation (enabled 2026-08-17 — findings only)
 
 A monthly cloud routine ("Wave Index monthly discovery scan", 1st of each month 08:00 UTC) runs
