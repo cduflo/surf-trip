@@ -23,114 +23,142 @@ SPOT_META = {
     "Santa Bárbara Eco-Beach Resort": {
         "lat": 37.78, "lon": -25.50,
         "swell_ft": 5, "period_s": 9, "dir": [200, 330],
+        "strike_base": "Azores Surf Center — drop-in rental on Santa Bárbara Beach, guide for reef spots (azoressurfcenter.com)",
     },
     "Rincón": {
         "lat": 18.34, "lon": -67.25,
         "swell_ft": 4, "period_s": 8, "dir": [300, 360],
+        "strike_base": "Surf 787 — daily guided sessions at Domes/Indicators/Maria's, boards + villa (surf787.com)",
     },
     "Soup Bowl (Barbados) — autumn strike": {
         "lat": 13.21, "lon": -59.53,
         "swell_ft": 4, "period_s": 7, "dir": [0, 120],
+        "strike_base": "Round House Barbados — guesthouse on Soup Bowl, gear + guide contacts on arrival (roundhousebarbados.com)",
     },
     "Barbados (Freights + Soup Bowl)": {
         "lat": 13.21, "lon": -59.53,
         "swell_ft": 4, "period_s": 7, "dir": [0, 120],
+        "strike_base": "Round House Barbados — guesthouse on Soup Bowl, gear + guide contacts on arrival (roundhousebarbados.com)",
     },
     "Madeira (Jardim do Mar)": {
         "lat": 32.67, "lon": -17.10,
         "swell_ft": 5, "period_s": 10, "dir": [280, 360],
+        "strike_base": "Madeira Surf Center / guide Ruben Afonso — local guide at Jardim do Mar, gear + logistics (madeirasurfcenter.pt)",
     },
     "Chicama + Pacasmayo": {
         "lat": -7.84, "lon": -79.45,
         "swell_ft": 4, "period_s": 10, "dir": [180, 270],
+        "strike_base": "My Surf Camp Peru — airport pickup, lodging, boards, zodiac back up the point (mysurfcampperu.com)",
     },
     "Nova Scotia (Lawrencetown)": {
         "lat": 44.62, "lon": -63.32,
         "swell_ft": 4, "period_s": 8, "dir": [120, 220],
+        "strike_base": "East Coast Surf School — walk-up board + cold-water wetsuit rental at Lawrencetown Beach (ecsurfschool.com)",
     },
     "Outer Banks (Cape Hatteras)": {
         "lat": 35.22, "lon": -75.53,
         "swell_ft": 4, "period_s": 8, "dir": [90, 200],
+        "strike_base": "Rodanthe Surf Shop — local shop since '89, board rental, daily reports, at the pier (rodanthesurfshop.com)",
     },
     "Zicatela (Puerto Escondido proper)": {
         "lat": 15.86, "lon": -97.07,
         "swell_ft": 6, "period_s": 12, "dir": [180, 240],
+        "strike_base": "Central Surf — walk-up shop on Zicatela beach, board rental + local knowledge (WhatsApp)",
     },
     "Puerto Escondido (La Punta base)": {
         "lat": 15.86, "lon": -97.07,
         "swell_ft": 4, "period_s": 10, "dir": [180, 240],
+        "strike_base": "Central Surf — walk-up shop on Zicatela beach, board rental + local knowledge (WhatsApp)",
     },
     "Noah Surf House (Santa Cruz)": {
         "lat": 39.14, "lon": -9.38,
         "swell_ft": 4, "period_s": 9, "dir": [270, 350],
+        "strike_base": "Noah Surf House — on-site advanced program, daily transport to best break (noahsurfhouseportugal.com)",
     },
     "Ericeira": {
         "lat": 38.96, "lon": -9.42,
         "swell_ft": 4, "period_s": 9, "dir": [270, 350],
+        "strike_base": "Sandhi House — guesthouse + surf guide for advanced surfers, flexible short stays (sandhihouse.com)",
     },
     "Peniche + Baleal": {
         "lat": 39.36, "lon": -9.37,
         "swell_ft": 4, "period_s": 9, "dir": [270, 350],
+        "strike_base": "Sandhi House — guesthouse + surf guide for advanced surfers, flexible short stays (sandhihouse.com)",
     },
     "Peniche + Baleal — early summer": {
         "lat": 39.36, "lon": -9.37,
         "swell_ft": 4, "period_s": 9, "dir": [270, 350],
+        "strike_base": "Sandhi House — guesthouse + surf guide for advanced surfers, flexible short stays (sandhihouse.com)",
     },
     "El Zonte + El Tunco (La Libertad)": {
         "lat": 13.49, "lon": -89.42,
         "swell_ft": 4, "period_s": 10, "dir": [180, 250],
+        "strike_base": "LAOLA Surf Camp El Sunzal — on El Sunzal point, boards + van to Punta Roca when firing (lapointcamps.com)",
     },
     "Bundoran + Sligo": {
         "lat": 54.47, "lon": -8.28,
         "swell_ft": 5, "period_s": 9, "dir": [260, 340],
+        "strike_base": "Bundoran Surf Co — Main St base, guided reef/beach sessions, day-trip reach to Mullaghmore (bundoransurfco.com)",
     },
     "Hossegor + Capbreton": {
         "lat": 43.66, "lon": -1.44,
         "swell_ft": 4, "period_s": 9, "dir": [270, 330],
+        "strike_base": "Surf Guides Hossegor — guided sessions for advanced surfers, van to La Gravière/La Nord (surfguideshossegor.com)",
     },
     "Fuerteventura": {
         "lat": 28.39, "lon": -14.00,
         "swell_ft": 4, "period_s": 9, "dir": [310, 360],
+        "strike_base": "Outer Reef Surf Camp — advanced program near north reef cluster, daily spot selection (outerreefsurftravel.com)",
     },
     "Famara (Lanzarote)": {
         "lat": 29.10, "lon": -13.56,
         "swell_ft": 4, "period_s": 9, "dir": [310, 360],
+        "strike_base": "Calima Surf — in Caleta de Famara, advanced camp + trips to north-coast reefs (calimasurf.com)",
     },
     "São Miguel (Azores)": {
         "lat": 37.78, "lon": -25.50,
         "swell_ft": 5, "period_s": 9, "dir": [200, 330],
+        "strike_base": "Azores Surf Center — drop-in rental on Santa Bárbara Beach, guide for reef spots (azoressurfcenter.com)",
     },
     "Taghazout + Tamraght": {
         "lat": 30.54, "lon": -9.71,
         "swell_ft": 4, "period_s": 9, "dir": [290, 360],
+        "strike_base": "Surf Berbere — experienced surfer package, daily van to best break, on Hash Point (surfberbere.com)",
     },
     "Scorpion Bay (San Juanico)": {
         "lat": 26.23, "lon": -111.41,
         "swell_ft": 4, "period_s": 10, "dir": [180, 260],
+        "strike_base": "Scorpion Bay Hotel — village base near the points, book via WhatsApp (scorpionbayhotel.com)",
     },
     "Sagres / Algarve": {
         "lat": 37.00, "lon": -8.94,
         "swell_ft": 4, "period_s": 9, "dir": [250, 330],
+        "strike_base": "Sagres Natura — advanced surfer program, day-by-day booking, boards + pickup (sagresnatura.com)",
     },
     "Galicia (Pantín / Razo)": {
         "lat": 43.56, "lon": -8.23,
         "swell_ft": 5, "period_s": 9, "dir": [280, 350],
+        "strike_base": "Galicia Surf Camp — beachfront at Razo, 100+ boards, airport transfers from A Coruña (nomadsurfers.com)",
     },
     "San Onofre + Doheny (San Clemente)": {
         "lat": 33.38, "lon": -117.59,
         "swell_ft": 3, "period_s": 8, "dir": [180, 270],
+        "strike_base": "T Street Surf Shop — walk-in rental in San Clemente, short drive to San-O + Doheny (surfboardrental-sanclemente.com)",
     },
     "North Shore (Oahu) — winter base": {
         "lat": 21.59, "lon": -158.10,
         "swell_ft": 6, "period_s": 12, "dir": [300, 360],
+        "strike_base": "Surf N Sea — Haleiwa shop since '65, walk-up gun/shortboard rental, daily swell reports (surfnsea.com)",
     },
     "La Saladita + Troncones": {
         "lat": 17.72, "lon": -101.75,
         "swell_ft": 4, "period_s": 10, "dir": [180, 260],
+        "strike_base": "Capitan Mantarraya — Troncones base, board rental + guided runs to La Saladita (tronconestours.com)",
     },
     "Pavones": {
         "lat": 8.38, "lon": -83.15,
         "swell_ft": 4, "period_s": 12, "dir": [180, 240],
+        "strike_base": "Pavones Surf Oasis — steps from the point, nightly stays + expert local guides (pavonessurfoasis.com)",
     },
 }
 
@@ -187,6 +215,7 @@ def main():
             "air_f": t.get("air_f"),
             "nightly_usd": t.get("nightly_usd"),
             "wetsuit": t.get("wetsuit", ""),
+            "strike_base": meta.get("strike_base", ""),
             "notes": t["booking"],
         })
 

@@ -37,6 +37,7 @@
     350
    ],
    "wetsuit": "springsuit or 2mm",
+   "strike_base": "Azores Surf Center — drop-in rental on Santa Bárbara Beach, guide for reef spots (azoressurfcenter.com)",
    "notes": "Villa resort + on-site school; 3–6mo"
   },
   {
@@ -74,6 +75,7 @@
     250
    ],
    "wetsuit": "trunks",
+   "strike_base": "Surf 787 — daily guided sessions at Domes/Indicators/Maria's, boards + villa (surf787.com)",
    "notes": "Easy; winter 3–6mo"
   },
   {
@@ -109,6 +111,7 @@
     250
    ],
    "wetsuit": "trunks",
+   "strike_base": "Round House Barbados — guesthouse on Soup Bowl, gear + guide contacts on arrival (roundhousebarbados.com)",
    "notes": "Walk-in; watch the hurricane models"
   },
   {
@@ -147,6 +150,7 @@
     250
    ],
    "wetsuit": "3/2 or springsuit",
+   "strike_base": "Madeira Surf Center / guide Ruben Afonso — local guide at Jardim do Mar, gear + logistics (madeirasurfcenter.pt)",
    "notes": "Easy; village lodging"
   },
   {
@@ -185,6 +189,7 @@
     120
    ],
    "wetsuit": "3/2 (4/3 Jul–Aug)",
+   "strike_base": "My Surf Camp Peru — airport pickup, lodging, boards, zodiac back up the point (mysurfcampperu.com)",
    "notes": "Easy; hotel packages"
   },
   {
@@ -220,6 +225,7 @@
     120
    ],
    "wetsuit": "3/2 Aug → 4/3 by Oct",
+   "strike_base": "East Coast Surf School — walk-up board + cold-water wetsuit rental at Lawrencetown Beach (ecsurfschool.com)",
    "notes": "Easy"
   },
   {
@@ -255,6 +261,7 @@
     250
    ],
    "wetsuit": "trunks Aug → 3/2 by late Oct",
+   "strike_base": "Rodanthe Surf Shop — local shop since '89, board rental, daily reports, at the pier (rodanthesurfshop.com)",
    "notes": "House rentals easy"
   },
   {
@@ -293,6 +300,7 @@
     120
    ],
    "wetsuit": "trunks",
+   "strike_base": "Central Surf — walk-up shop on Zicatela beach, board rental + local knowledge (WhatsApp)",
    "notes": "Easy; hotels on the strip"
   },
   {
@@ -327,6 +335,7 @@
     450
    ],
    "wetsuit": "3/2",
+   "strike_base": "Noah Surf House — on-site advanced program, daily transport to best break (noahsurfhouseportugal.com)",
    "notes": "8 rooms + 13 bungalows; 7-night packages"
   },
   {
@@ -367,6 +376,7 @@
     120
    ],
    "wetsuit": "trunks",
+   "strike_base": "LAOLA Surf Camp El Sunzal — on El Sunzal point, boards + van to Punta Roca when firing (lapointcamps.com)",
    "notes": "Easy; near walk-in"
   },
   {
@@ -401,6 +411,7 @@
     250
    ],
    "wetsuit": "4/3 + booties (hood by Oct)",
+   "strike_base": "Bundoran Surf Co — Main St base, guided reef/beach sessions, day-trip reach to Mullaghmore (bundoransurfco.com)",
    "notes": "Easy"
   },
   {
@@ -435,6 +446,7 @@
     250
    ],
    "wetsuit": "3/2",
+   "strike_base": "Surf Guides Hossegor — guided sessions for advanced surfers, van to La Gravière/La Nord (surfguideshossegor.com)",
    "notes": "Sept lodging books early"
   },
   {
@@ -472,6 +484,7 @@
     250
    ],
    "wetsuit": "3/2 (spring by Mar)",
+   "strike_base": "Outer Reef Surf Camp — advanced program near north reef cluster, daily spot selection (outerreefsurftravel.com)",
    "notes": "Easy; many camps"
   },
   {
@@ -510,6 +523,7 @@
     120
    ],
    "wetsuit": "3/2 (spring by Mar)",
+   "strike_base": "Calima Surf — in Caleta de Famara, advanced camp + trips to north-coast reefs (calimasurf.com)",
    "notes": "Easy; school capital"
   },
   {
@@ -548,6 +562,7 @@
     120
    ],
    "wetsuit": "3/2 (4/3 midwinter for some)",
+   "strike_base": "Surf Berbere — experienced surfer package, daily van to best break, on Hash Point (surfberbere.com)",
    "notes": "Camps 1–3mo"
   },
   {
@@ -584,6 +599,7 @@
     120
    ],
    "wetsuit": "trunks or springsuit",
+   "strike_base": "Scorpion Bay Hotel — village base near the points, book via WhatsApp (scorpionbayhotel.com)",
    "notes": "Scorpion Bay Hotel operating (online booking, restaurant, rentals); trip remains a swell-chase expedition"
   },
   {
@@ -619,6 +635,7 @@
     250
    ],
    "wetsuit": "3/2",
+   "strike_base": "Sagres Natura — advanced surfer program, day-by-day booking, boards + pickup (sagresnatura.com)",
    "notes": "Easy"
   },
   {
@@ -653,6 +670,7 @@
     120
    ],
    "wetsuit": "4/3 (or warm 3/2)",
+   "strike_base": "Galicia Surf Camp — beachfront at Razo, 100+ boards, airport transfers from A Coruña (nomadsurfers.com)",
    "notes": "Self-assemble; easy"
   },
   {
@@ -689,6 +707,7 @@
     250
    ],
    "wetsuit": "springsuit (trunks Aug–Sep)",
+   "strike_base": "T Street Surf Shop — walk-in rental in San Clemente, short drive to San-O + Doheny (surfboardrental-sanclemente.com)",
    "notes": "Easy; state-park passes; camps and rentals"
   },
   {
@@ -726,6 +745,7 @@
     450
    ],
    "wetsuit": "trunks",
+   "strike_base": "Surf N Sea — Haleiwa shop since '65, walk-up gun/shortboard rental, daily swell reports (surfnsea.com)",
    "notes": "Vacation rentals; winter books early"
   },
   {
@@ -764,6 +784,7 @@
     120
    ],
    "wetsuit": "trunks",
+   "strike_base": "Capitan Mantarraya — Troncones base, board rental + guided runs to La Saladita (tronconestours.com)",
    "notes": "Beach houses 3–6mo"
   },
   {
@@ -799,6 +820,7 @@
     250
    ],
    "wetsuit": "trunks",
+   "strike_base": "Pavones Surf Oasis — steps from the point, nightly stays + expert local guides (pavonessurfoasis.com)",
    "notes": "DIY; limited lodging"
   }
  ]
