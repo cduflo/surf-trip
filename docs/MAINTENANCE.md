@@ -37,6 +37,31 @@ python3 gen_radar.py` → verify null checks still pass → commit with a dated 
 changelog entry → republish the artifact → copy `strike_radar.json` to SurfBot if the strike
 roster changed.
 
+## Required fields for new trips
+
+Every trip in `data/trips.json` must have all of these fields:
+
+| Field | Type | Description |
+|---|---|---|
+| `name` | string | Destination + qualifier (e.g. "Playa Guiones (Nosara) — dry season") |
+| `country` | string | Country name |
+| `region` | string | Geographic region (Central America, Southeast Asia, etc.) |
+| `window` | string | Season window (e.g. "Feb–Apr") |
+| `months` | int[] | 1-indexed month numbers the window spans |
+| `travel_note` | string | Door-to-door routing from BOS with approximate hours |
+| `airport` | string | Destination IATA code for Google Flights fare search (e.g. "LIR") |
+| `scores` | object | All 10 dimension scores (consistency through strikeability) |
+| `note` | string | Free-text editorial note |
+| `cost_band` | string | "$" / "$$" / "$$$" / "$$$$" |
+| `min_days` | int | Minimum viable trip length in days |
+| `booking` | string | Lead-time and booking notes |
+| `water_f` | [int,int] | In-window sea temperature range in °F |
+| `air_f` | [int,int] | In-window daytime air temperature range in °F |
+| `nightly_usd` | [int,int] | Estimated nightly accommodation cost range in USD |
+| `wetsuit` | string | Rubber required (e.g. "trunks", "3/2", "4/3 + booties") |
+
+Optional: `pool` (bool), `resort_pool` (bool), `cluster` (string), `modes` (object).
+
 ## Candidates (intake list — score at next audit)
 
 - 2026-08-19: Majestic Surf Resort (Krui, Sumatra) — infinity-pool resort facing Ujung Bocur, opening summer 2026; score once proven operating [https://majesticsurfresort.com/]

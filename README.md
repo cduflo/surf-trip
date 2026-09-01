@@ -6,10 +6,11 @@ strike mission (fly on the forecast; strikeability-gated) — plus a wave-pool t
 untiered calibration rows when off, fully ranked when on; family division requires resort pools).
 
 - `METHODOLOGY.md` — dimensions, weights, anchors, caveats
-- `data/trips.json` — the dataset (9 scores per trip + notes)
+- `data/trips.json` — the dataset (9 scores per trip + notes + `airport` IATA code for fare search)
 - `score.py` — composite scores, tiers, ±25% weight-sensitivity bands, month calendar → `RANKINGS.md`, `rankings.csv`
 - `gen_report.py` — builds `report.html` (the published artifact) from the dataset
 - `gen_radar.py` — exports `data/strike_radar.json`, the strike-eligible portfolio for SurfBot's radar
+- `monthly_picks.py` — monthly Telegram digest: strike missions (next 2 weeks, solo fare) + planning picks (3mo out, fam/3 fare) via SerpApi
 - `docs/MAINTENANCE.md` — refresh cadence (semi-annual coverage audits, decay passes) + candidate intake
 
 Regenerate everything after editing scores or weights:
@@ -17,3 +18,13 @@ Regenerate everything after editing scores or weights:
 ```
 python3 score.py && python3 gen_report.py
 ```
+
+Send the monthly picks (or preview with `--dry-run`):
+
+```
+python3 monthly_picks.py --dry-run     # preview to stdout
+python3 monthly_picks.py               # send to Telegram (needs .env)
+```
+
+Requires `google-search-results` (`pip install google-search-results`) and a `.env` with
+`SERPAPI_KEY`, `TELEGRAM_BOT_TOKEN`, and `TELEGRAM_CHAT_ID`.

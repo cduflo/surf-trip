@@ -65,6 +65,6 @@ Nine dimensions, each scored 0–10 against written anchors. Composite = Σ (wei
 
 ## Outputs
 
-- `data/trips.json` — the dataset (one object per trip, all 9 scores + notes).
+- `data/trips.json` — the dataset (one object per trip, all 9 scores + notes + `airport` IATA code).
 - `score.py` — computes composites, tiers, sensitivity bands, month-by-month calendar.
 - `RANKINGS.md` / `rankings.csv` — generated tables. Re-run with `python3 score.py`.
