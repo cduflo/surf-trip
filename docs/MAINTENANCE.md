@@ -80,6 +80,12 @@ Optional: `pool` (bool), `resort_pool` (bool), `cluster` (string), `modes` (obje
 - 2026-08-17: Hotel Fermata (Santa Teresa, Costa Rica) — 35-room beachfront hotel on La Lora break, opened Dec 2025, lower-confidence source, verify before scoring [hospitality trade coverage — verify directly]
 - 2026-08-17: Lamangata Luxury Surf Resort (Dominical, Costa Rica) — all-inclusive boutique resort on an already-scored coastline [https://www.surfer.com/culture/lamangata-luxury-surf-resort-costa-rica]
 
+- 2026-10-01: Cascara Resort (Weligama, Sri Lanka) — boutique surf hotel opened 2026 on the already-scored Weligama–Ahangama coastline, inland/garden setup, tuktuk-to-surf [https://littlewanderbook.com/recentposts/weligama-sri-lanka-surfing-hotels-hostels-and-restaurants/]
+- 2026-10-01: Sines Surfmaroc (Tamraght, Morocco) — new budget surf camp for 2026 on the already-scored Taghazout + Tamraght corridor; low differentiation, verify before scoring [https://www.booksurfcamps.com/sines-surfmaroc/5-jours-en-pack-ride-stage-de-surf-intensif-et-culture-marocaine-a-tamraght-maroc]
+- 2026-10-01: Riyue Bay Surf Resort / SURFLAND (Wanning, Hainan, China) — large PerfectSwell wave-pool resort complex with two hotels, opened Nov 2025 [https://laotiantimes.com/2025/11/25/riyue-bay-surf-resort-opens-to-kick-off-2026-hainan-marine-tourism-year/]
+- 2026-10-01: Endless Surf at ADRENA (Red Sea, Saudi Arabia) — 215m saltwater pneumatic wave lagoon opened Mar 2026 inside a new adventure-sports district [https://endlesssurf.com/2026/02/24/endless-surf-unveils-premier-surf-lagoon-at-adrena-the-red-seas-new-sports-and-entertainment-district/]
+- 2026-10-01: Beyond The Club (São Paulo, Brazil) — world's largest Wavegarden Cove (62 modules), Medina/Toledo-backed, operational since ~2025 but access appears private/gated-community only — verify public bookability before scoring [https://wavegarden.com/beyond-the-club-the-3rd-wavegarden-cove-coming-to-brazil-signs-partnership-with-2-x-world-champion-filipe-toledo/]
+
 ## Automation (enabled 2026-08-17 — findings only)
 
 A monthly cloud routine ("Wave Index monthly discovery scan", 1st of each month 08:00 UTC) runs
