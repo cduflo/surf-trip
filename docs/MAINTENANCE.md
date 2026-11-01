@@ -64,6 +64,10 @@ Optional: `pool` (bool), `resort_pool` (bool), `cluster` (string), `modes` (obje
 
 ## Candidates (intake list — score at next audit)
 
+- 2026-11-01: Silvestre Nosara Hotel & Residences (Playa Guiones, Nosara, Costa Rica) — new 9-10 room boutique hotel/residences steps from the Guiones break with its own surf club; recurrence of the property-on-known-coast blind spot on a coastline the index already scores (rows #30/#38) [https://www.luxurytraveladvisor.com/hotels/silvestre-nosara-hotel-residences-debuts-costa-rica]
+- 2026-11-01: Las Golondrinas KM59 (Surf City, El Salvador) — second hotel from the Las Golondrinas surf-hotel chain, ~100m from the beach in the K59/K61 corridor the index already scores (K59 Surf Resort #24, El Zonte+El Tunco #41); opening date unconfirmed — one report says already open, the chain's own copy says 2026-2027 — verify before scoring [https://dukesurf.com/en/Las-Golondrinas-opens-its-second-hotel-in-El-Salvador/]
+- 2026-11-01: Amarena Canvas Beach Hotel (Playa Hermosa / Místico development, Costa Rica) — new tent-architecture eco-luxury hotel opened ~Apr 2026 on the UNCOVERED Jacó/Playa Hermosa coastline (zone question, not a property add onto an existing row) [https://ticotimes.net/2026/04/30/costa-rica-adds-new-sustainable-luxury-hotel-near-playa-hermosa]
+
 - 2026-08-19: Majestic Surf Resort (Krui, Sumatra) — infinity-pool resort facing Ujung Bocur, opening summer 2026; score once proven operating [https://majesticsurfresort.com/]
 - 2026-08-19: Soul & Surf Algarve (Burgau, Portugal) — brand's relocated all-inclusive retreat, opened Apr 2026; new location unproven [https://www.soulandsurf.com/retreats/portugal/]
 - 2026-08-19: Mandla Resort (El Transito, Nicaragua) — coaching resort on an UNCOVERED coastline between the NW and SW corridors (zone question, not property add)
