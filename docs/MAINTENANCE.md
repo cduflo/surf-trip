@@ -80,6 +80,13 @@ Optional: `pool` (bool), `resort_pool` (bool), `cluster` (string), `modes` (obje
 - 2026-08-17: Hotel Fermata (Santa Teresa, Costa Rica) — 35-room beachfront hotel on La Lora break, opened Dec 2025, lower-confidence source, verify before scoring [hospitality trade coverage — verify directly]
 - 2026-08-17: Lamangata Luxury Surf Resort (Dominical, Costa Rica) — all-inclusive boutique resort on an already-scored coastline [https://www.surfer.com/culture/lamangata-luxury-surf-resort-costa-rica]
 
+- 2026-12-01: Las Golondrinas KM59 (Surf City, El Salvador) — 18-guest boutique hotel from the Argentine Las Golondrinas chain, ~100m from the beach by the already-scored K59/K61 breaks; new property on a covered coastline [https://dukesurf.com/en/Las-Golondrinas-opens-its-second-hotel-in-El-Salvador/]
+- 2026-12-01: Marriott Aloft Punta Roca (La Libertad, El Salvador) — first Aloft in El Salvador, 100+ rooms, construction authorized June 2026 at Punta Roca in the already-covered La Libertad corridor; not yet operating, score once proven open [https://elsalvadorinenglish.com/2026/06/08/marriott-to-open-first-aloft-hotel-in-el-salvadors-surf-capital-punta-roca/]
+- 2026-12-01: Hue Siargao (Siargao, Philippines) — boutique resort with two infinity pools near Cloud 9, opened 27 Jul 2026; new property on the already-covered Siargao coastline [https://tribune.net.ph/2026/08/29/a-new-hue-colors-siargao]
+- 2026-12-01: Susurros del Corazón, Auberge Resorts Collection (Punta Mita, Mexico) — new luxury resort with private-speedboat surf safaris and tailored lessons, opened 2026; already-covered coastline (Punta Mita rows) [https://www.luxurytravelmagazine.com/news-articles/susurros-del-corazon-auberge-resorts-collection-opens-in-mexicos-punta-de-mita]
+- 2026-12-01: Riyue Bay Surf Resort (Wanning, Hainan, China) — China's first purpose-built surf resort, 132 keys + American Wave Machines wave pool, opened Nov 2025; entirely new region/coastline not currently in the index — zone question for next audit [https://tools.prnewswire.com/en-us/live/20813/release/20251125EN31957]
+- 2026-12-01: Atlantic Park / Wavegarden Cove (Virginia Beach, VA) — update to the 2026-08-17 filing: on-site hotel The Sitio (20 rooms) opened Mar 2026, confirming resort_pool family-gate eligibility for this already-filed candidate [https://www.hospitalitynet.org/announcement/41014159/the-sitio-hotel-at-atlantic-park-to-open-on-march-16th-2026]
+
 ## Automation (enabled 2026-08-17 — findings only)
 
 A monthly cloud routine ("Wave Index monthly discovery scan", 1st of each month 08:00 UTC) runs
